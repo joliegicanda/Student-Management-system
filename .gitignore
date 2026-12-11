@@ -1,0 +1,8 @@
+target/
+out/
+db.properties
+.env
+*.class
+.idea/
+*.iml
+.vscode/

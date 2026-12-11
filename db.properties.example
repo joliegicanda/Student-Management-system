@@ -1,0 +1,7 @@
+# Copy this file to "db.properties" and fill in YOUR OWN values.
+# db.properties is listed in .gitignore, so the password is never committed.
+# Alternative: set the environment variables DB_URL, DB_USER and DB_PASSWORD
+# (environment variables win over the file).
+db.url=jdbc:postgresql://localhost:5432/sms
+db.user=your_user
+db.password=your_password
